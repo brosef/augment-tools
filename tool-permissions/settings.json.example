@@ -1,0 +1,21 @@
+{
+  // Example settings.json for Go developers using the approve-go-dev-commands.sh script
+  // Copy relevant sections to your ~/.augment/settings.json
+  
+  "toolPermissions": [
+    // Use the script-policy for shell command validation
+    // The script receives command details via stdin and exits 0 to allow, 1 to deny
+    {
+      "toolName": "launch-process",
+      "permission": {
+        "type": "script-policy",
+        "script": "~/.augment/scripts/approve-go-dev-commands.sh"
+      }
+    }
+  ]
+  
+  // Optional: Other common settings
+  // "model": "sonnet4",
+  // "compact": true
+}
+
